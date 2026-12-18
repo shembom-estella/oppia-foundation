@@ -1,4 +1,4 @@
-# Oppia - Open source contributions
+# Oppia - foundation
 
 ## About Oppia
 
